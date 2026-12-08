@@ -14,7 +14,7 @@
 $ whoami
 ayush-tapase
 $ ./focus
-cybersecurity • ethical hacking • security engineering
+cybersecurity • CEH v13 • security engineering
 ```
 
 </div>
@@ -30,7 +30,7 @@ I enjoy learning how systems work, identifying weaknesses in controlled environm
 ```text
 NAME        : Ayush Tapase
 ROLE        : Cybersecurity Student
-FOCUS       : Ethical Hacking / VAPT / Network Security
+FOCUS       : Ethical Hacking / SOC / Network Security
 LEARNING    : CEH | Security Operations | Cloud Security
 LANGUAGES   : Python | HTML | CSS | JavaScript
 APPROACH    : Learn → Build → Test → Secure
