@@ -4,6 +4,7 @@
 
 ### Cybersecurity Student · Aspiring Security Analyst · Python Developer
 
+
 <a href="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&duration=2600&pause=850&color=50F727&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ayush+Tapase;Cybersecurity+%7C+Ethical+Hacking;Learning+CEH+%7C+Network+Security;Python+%7C+Kali+Linux+%7C+Nmap;Building+Security+Tools+and+Projects">
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&duration=2600&pause=850&color=50F727&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ayush+Tapase;Cybersecurity+%7C+Ethical+Hacking;Learning+CEH+%7C+Network+Security;Python+%7C+Kali+Linux+%7C+Nmap;Building+Security+Tools+and+Projects" alt="Typing animation">
 </a>
