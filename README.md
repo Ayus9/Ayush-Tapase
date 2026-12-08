@@ -23,10 +23,6 @@ cybersecurity • CEH v13 • security engineering
 
 ## `$ cat Profile.txt`
 
-I'm a **BCA student specializing in Cyber Security**, interested in ethical hacking, vulnerability assessment, network security, and building practical security tools.
-
-I enjoy learning how systems work, identifying weaknesses in controlled environments, and understanding how to secure applications and networks.
-
 ```text
 NAME        : Ayush Tapase
 ROLE        : Cybersecurity Student
@@ -35,6 +31,12 @@ LEARNING    : CEH | Security Operations | Cloud Security
 LANGUAGES   : Python | HTML | CSS | JavaScript
 APPROACH    : Learn → Build → Test → Secure
 ```
+
+I'm a **BCA student specializing in Cyber Security**, interested in ethical hacking, vulnerability assessment, network security, and building practical security tools.
+
+I enjoy learning how systems work, identifying weaknesses in controlled environments, and understanding how to secure applications and networks.
+
+
 
 ## `$ ./skills`
 
