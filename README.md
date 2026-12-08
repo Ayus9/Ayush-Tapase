@@ -53,7 +53,7 @@ I enjoy learning how systems work, identifying weaknesses in controlled environm
 
 ## `$ ./skills`
 
-### Cybersecurity & Networking
+### Tools of the Trade
 
 <p align="center">
   <a href="https://www.kali.org/"><img src="https://cdn.simpleicons.org/kalilinux/557C94" width="45" alt="Kali Linux"></a>&nbsp;&nbsp;
