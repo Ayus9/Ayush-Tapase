@@ -21,6 +21,19 @@ cybersecurity • CEH v13 • security engineering
 
 ---
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayush-tapase-fong/" target="_blank">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
+         width="50" height="50" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/fong_ayush" target="_blank">
+    <img src="https://cdn.simpleicons.org/x/FFFFFF"
+         width="50" height="50" alt="X"/>
+  </a>
+</p>
+```
+
 ## `$ cat Profile.txt`
 
 ```text
