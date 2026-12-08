@@ -44,7 +44,8 @@ I enjoy learning how systems work, identifying weaknesses in controlled environm
 
 <p align="center">
   <a href="https://www.kali.org/"><img src="https://cdn.simpleicons.org/kalilinux/557C94" width="45" alt="Kali Linux"></a>&nbsp;&nbsp;
-  <a href="https://nmap.org/"><img src="https://cdn.simpleicons.org/nmap/4EAA25" width="45" alt="Nmap"></a>&nbsp;&nbsp;
+  <a href="https://nmap.org/"><img src="https://cdn.simpleicons.org/nmap/4EAA25" 
+     alt="Nmap" width="45" height="45"/></a>&nbsp;&nbsp;
   <a href="https://www.wireshark.org/"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="45" alt="Wireshark"></a>&nbsp;&nbsp;
   <a href="https://www.metasploit.com/"><img src="https://cdn.simpleicons.org/metasploit/2596CD" width="45" alt="Metasploit"></a>&nbsp;&nbsp;
   <a href="https://portswigger.net/burp"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="45" alt="Burp Suite"></a>&nbsp;&nbsp;
