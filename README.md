@@ -70,9 +70,6 @@ I enjoy learning how systems work, identifying weaknesses in controlled environm
 <p align="center">
   <a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/3776AB" width="45" alt="Python"></a>&nbsp;&nbsp;
   <a href="https://flask.palletsprojects.com/"><img src="https://cdn.simpleicons.org/flask/FFFFFF" width="45" alt="Flask"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.simpleicons.org/html5/E34F26" width="45" alt="HTML5"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.simpleicons.org/css3/1572B6" width="45" alt="CSS3"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="45" alt="JavaScript"></a>&nbsp;&nbsp;
   <a href="https://git-scm.com/"><img src="https://cdn.simpleicons.org/git/F05032" width="45" alt="Git"></a>&nbsp;&nbsp;
   <a href="https://github.com/"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="45" alt="GitHub"></a>
 </p>
