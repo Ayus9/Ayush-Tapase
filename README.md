@@ -21,7 +21,7 @@ cybersecurity • CEH v13 • security engineering
 
 ---
 
-## `$ cat about.txt`
+## `$ cat Profile.txt`
 
 I'm a **BCA student specializing in Cyber Security**, interested in ethical hacking, vulnerability assessment, network security, and building practical security tools.
 
