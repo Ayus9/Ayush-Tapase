@@ -105,7 +105,7 @@ A collection of work and deliverables from internship learning and practical act
 - Vulnerability Assessment and Penetration Testing
 - Network security, monitoring, and troubleshooting
 - Web application security and OWASP
-- Cloud and infrastructure security
+
 
 ## `$ ./github-stats`
 
